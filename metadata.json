@@ -1,0 +1,6 @@
+{
+  "name": "Muna AI",
+  "description": "A real-time multilingual voice AI assistant powered by Gemini Live API and Firebase AI Logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
